@@ -10,7 +10,7 @@
 
 [分布式/微服务](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
-[中间件/源码分析](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
+[中间件/源码分析](https://github.com/liweihua274/java-learn/wiki/%E4%B8%AD%E9%97%B4%E4%BB%B6-%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
 
 [设计模式](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
