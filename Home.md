@@ -1,4 +1,4 @@
-java基础
+[java基础](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
 数据存储
 
