@@ -2,7 +2,7 @@
 
 [jvm](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
-[数据存储Mysql/Redis/ElasticSearch](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
+[数据存储Mysql/Redis/ElasticSearch](https://github.com/liweihua274/java-learn/wiki/%E6%95%B0%E6%8D%AE%E5%AD%98%E5%82%A8)
 
 [并发编程](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
