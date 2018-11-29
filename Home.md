@@ -1,6 +1,6 @@
-[java基础](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
+[java基础](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80) [jvm](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
-[jvm](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
+
 
 [并发](https://github.com/liweihua274/java-learn/wiki/java%E5%9F%BA%E7%A1%80)
 
